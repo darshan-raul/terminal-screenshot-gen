@@ -1,7 +1,7 @@
-# Mac Terminal Style Generator
+# Freeze
+> Terminal window style Generator
 
 A minimal Python script that wraps any terminal screenshot into a macOS-style window with a drop shadow and rounded corners.
-
 
 From this 
 
